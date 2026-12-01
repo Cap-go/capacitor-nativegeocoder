@@ -13,15 +13,14 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@capacitor/core": "^8.5.2",
-    "@capacitor/android": "^8.5.2",
-    "@capacitor/ios": "^8.5.2",
-    "@capgo/capacitor-nativegeocoder": "file:..",
-    "@capgo/capacitor-updater": "^8.45.11"
+    "@capacitor/core": "^9.0.0",
+    "@capacitor/android": "^9.0.0",
+    "@capacitor/ios": "^9.0.0",
+    "@capgo/capacitor-nativegeocoder": "file:.."
   },
   "devDependencies": {
-    "@capacitor/cli": "^8.5.2",
-    "vite": "^8.3.0",
+    "@capacitor/cli": "^9.0.0",
+    "vite": "^8.4.0",
     "typescript": "^6.0.3"
   },
   "author": "",
