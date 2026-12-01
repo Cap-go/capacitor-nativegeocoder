@@ -9,7 +9,6 @@ android {
 
 dependencies {
     implementation project(':capgo-capacitor-nativegeocoder')
-    implementation project(':capgo-capacitor-updater')
 
 }
 
