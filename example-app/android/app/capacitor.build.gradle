@@ -7,9 +7,9 @@ android {
   }
 }
 
-apply from: "../capacitor-cordova-android-plugins/cordova.variables.gradle"
 dependencies {
     implementation project(':capgo-capacitor-nativegeocoder')
+    implementation project(':capgo-capacitor-updater')
 
 }
 
