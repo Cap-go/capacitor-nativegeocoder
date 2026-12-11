@@ -1,13 +1,15 @@
-# @capgo/capacitor-nativegeocoder
+# Capacitor Native Geocoder Plugin: Forward and Reverse Geocoding
 
 Turn coordinates into addresses and addresses into coordinates from your Capacitor app with the native geocoders on iOS and Android.
+
+`@capgo/capacitor-nativegeocoder` is a Capacitor plugin for iOS, Android and Web, usable in Ionic and plain Capacitor apps.
 
 <a href="https://capgo.app/?ref=plugin_nativegeocoder"><img src="https://capgo.app/readme-banner.svg?repo=Cap-go/capacitor-nativegeocoder" alt="Capgo - Build Capacitor apps with AI, ship updates instantly" /></a>
 
 <div align="center">
   <p><b>Capgo</b>: push fixes to your Capacitor users in minutes, build signed iOS and Android apps without a Mac, and roll back in one click.</p>
   <h2><a href="https://capgo.app/register/?ref=plugin_nativegeocoder">➡️ Get started for free</a></h2>
-  <p>14-day unlimited free trial. No credit card required</p>
+  <p>14-day free trial. No credit card required</p>
 </div>
 
 > 🤖 **Building with an AI coding agent?** Install [Capgo skills](https://capgo.app/skills/?ref=plugin_nativegeocoder) so Claude Code, Codex, Cursor, Copilot, or Gemini CLI know how to install and use `@capgo/capacitor-nativegeocoder` in your Capacitor app: `npx skills add Cap-go/capgo-skills`. Then ask your agent: *"Add @capgo/capacitor-nativegeocoder to my Capacitor app and wire it up."* [Agent setup guides](https://capgo.app/agents/?ref=plugin_nativegeocoder) · [Hosted MCP](https://capgo.app/docs/ai/mcp/?ref=plugin_nativegeocoder)
@@ -38,9 +40,13 @@ We build, improve and fix our plugins with heavy use of AI, so issues usually ge
 
 ## Documentation
 
-The most complete doc is available here: https://capgo.app/docs/plugins/nativegeocoder/
+Read the full [Capacitor Native Geocoder plugin documentation](https://capgo.app/docs/plugins/nativegeocoder/) on the Capgo docs, or start with the [Capacitor Native Geocoder getting started guide](https://capgo.app/docs/plugins/nativegeocoder/getting-started/).
 
-## Compatibility
+Moving from Cordova? Follow the [cordova-plugin-nativegeocoder to Capacitor migration guide](https://capgo.app/blog/cordova-plugin-nativegeocoder-alternative/).
+
+<a id="compatibility"></a>
+
+## Capacitor version compatibility
 
 | Plugin version | Capacitor compatibility | Maintained |
 | -------------- | ----------------------- | ---------- |
@@ -52,20 +58,9 @@ The most complete doc is available here: https://capgo.app/docs/plugins/nativege
 
 > **Note:** The major version of this plugin follows the major version of Capacitor. Use the version that matches your Capacitor installation (e.g., plugin v9 for Capacitor 9). Only the latest major version is actively maintained.
 
-## Migrating from v8 to v9
+<a id="install"></a>
 
-v9 of `@capgo/capacitor-nativegeocoder` targets Capacitor 9. Update Capacitor and this plugin together, then sync the native projects:
-
-```bash
-npm install @capacitor/core@^9.0.0 @capacitor/cli@^9.0.0 @capacitor/ios@^9.0.0 @capacitor/android@^9.0.0 @capgo/capacitor-nativegeocoder@^9.0.0
-npx cap sync
-```
-
-Capacitor 9 needs Node.js 24+, iOS 16+ (Xcode 27) and Android minSdk 26 / compileSdk 37. Follow the official [Capacitor 9 update guide](https://capacitorjs.com/docs/updating/9-0) for the app side changes.
-
-No plugin API was removed: the JavaScript API of v9 is the same as v8.
-
-## Install
+## Install the Capacitor Native Geocoder plugin
 
 You can use our AI-Assisted Setup to install the plugin. Add the Capgo skills to your AI tool using the following command:
 
@@ -121,7 +116,22 @@ There is no way to use this plugin on the web without a Google API key.
 
 The return data is limited to the data available from the native API on the device, as example `formatted_address` is not available in web implementation, as it's not available in the native API.
 
-## API
+## Migrating from v8 to v9
+
+v9 of `@capgo/capacitor-nativegeocoder` targets Capacitor 9. Update Capacitor and this plugin together, then sync the native projects:
+
+```bash
+npm install @capacitor/core@^9.0.0 @capacitor/cli@^9.0.0 @capacitor/ios@^9.0.0 @capacitor/android@^9.0.0 @capgo/capacitor-nativegeocoder@^9.0.0
+npx cap sync
+```
+
+Capacitor 9 needs Node.js 24+, iOS 16+ (Xcode 27) and Android minSdk 26 / compileSdk 37. Follow the official [Capacitor 9 update guide](https://capacitorjs.com/docs/updating/9-0) for the app side changes.
+
+No plugin API was removed: the JavaScript API of v9 is the same as v8.
+
+<a id="api"></a>
+
+## Capacitor Native Geocoder plugin API
 
 <docgen-index>
 
