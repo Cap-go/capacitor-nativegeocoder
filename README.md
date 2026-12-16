@@ -1,5 +1,7 @@
 # Capacitor Native Geocoder Plugin: Forward and Reverse Geocoding
 
+<a id="capgocapacitor-nativegeocoder"></a>
+
 Turn coordinates into addresses and addresses into coordinates from your Capacitor app with the native geocoders on iOS and Android.
 
 `@capgo/capacitor-nativegeocoder` is a Capacitor plugin for iOS, Android and Web, usable in Ionic and plain Capacitor apps.
